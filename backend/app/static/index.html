@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vault.AI</title>
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="vendor/vault-icon.png">
+  <link rel="stylesheet" href="style.css?v=20261202">
+  <link id="hljs-theme" rel="stylesheet" href="vendor/hljs-dark.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="nav" aria-label="Main">
+    <a class="brand" href="#/home" aria-label="Vault.AI home">
+      <img src="vendor/vault-logo.png" alt="Vault.AI" width="480" height="160">
+    </a>
+    <nav>
+      <a href="#/home" data-nav="home">Home</a>
+      <a href="#/specialists" data-nav="specialists">Specialists</a>
+      <a href="#/kbs" data-nav="kbs">Knowledge bases</a>
+      <a href="#/settings" data-nav="settings">Settings</a>
+    </nav>
+    <a class="status" id="status" href="#/settings"><span class="dot"></span><span id="status-text">Checking…</span></a>
+  </aside>
+  <main id="view" tabindex="-1" aria-live="polite"></main>
+</div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<noscript><p style="padding:2rem">Vault.AI needs JavaScript enabled.</p></noscript>
+<script src="vendor/marked.umd.js"></script>
+<script src="vendor/purify.min.js"></script>
+<script src="vendor/highlight.min.js"></script>
+<script src="app.js?v=20261202"></script>
+</body>
+</html>

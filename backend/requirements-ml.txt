@@ -1,0 +1,2 @@
+# OPTIONAL alternative embedder (set EMBEDDER=sentence-transformers). Pulls in PyTorch (large: ~2 GB).
+sentence-transformers>=2.7

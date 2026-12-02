@@ -1,25 +1,10 @@
-# Secrets
 .env
-.dev.vars
-
-# Python
+.env.*
+!.env.example
 __pycache__/
-*.pyc
-*.pyo
 .venv/
-venv/
-
-# Cloudflare
-.wrangler/
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Editors
-.vscode/
-.idea/
-
-# Generated files
-history.json
-ui/index.html
+.pytest_cache/
+backend/data/
+node_modules/
+.next/
+out/
